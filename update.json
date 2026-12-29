@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1EkIxLJRwPi1gN3bg1HzyC9QgiyDDtKQC&export=download&confirm=t",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1dUDutUFEnSnPhDm9JoQZYWQqR_LogEmg&export=download&confirm=t",
   "mandatory": false,
-  "notes": "إصلاح كبسولات اسم السورة والجزء ورقم الصفحة في القراءة الرأسية حتى لا تتداخل مع إطار السورة، وتصغير أيقونة رقم الصفحة أسفل الصفحة",
-  "sha256": "eb47e60207daaa6eb75d989e9265e8e995793033e27abe5bbba116ace4c8e0f3",
-  "versionCode": 32,
-  "versionName": "12.19"
+  "notes": "الوضع الرأسي بفكرة التمرير المتصل وشريط علوي رفيع، تظبيط الوضع الأفقي، تصغير رقم الصفحة، توسيع معاني الكلمات، وتنزيل التحديث في الخلفية بشريط فخم وزر تثبيت البرنامج داخل التطبيق",
+  "sha256": "d4eaf17527f6e2caeb16edf58300c055e97c5ab5e13f407b2203c2db947bfc7c",
+  "versionCode": 33,
+  "versionName": "12.20"
 }
