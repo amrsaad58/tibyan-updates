@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1TcX9TNbRmQvLWbOHZX1OgcY3N0xF-cq1&export=download&confirm=t",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1CGhssgCmPgIWb97ZCkyHBGvbKgNmDnr3&export=download&confirm=t",
   "mandatory": false,
-  "notes": "الوضع الرأسي والأفقي بتصميم الفيديو، إزالة خط المنتصف والمربعات، أسهم صغيرة جنب السورة والجزء والصفحة تفتح الفهرس، رسالة تحديث أنيقة، وشريط أسفل عاجي صغير",
-  "sha256": "2aa3349b1f6d42880185b72d1b17dbe5f5bf283df4f6cf58b1145744db947be2",
-  "versionCode": 36,
-  "versionName": "12.23"
+  "notes": "زر إغلاق كارت المعنى، أول البقرة لوحدها، فاصل على الآية المحددة، أفقي ملء الشاشة بلا قص، زوم كالفيديو، استماع من الصفحة الحالية، صوت السبحة، أيقونة إشعارات جديدة، مزامنة كلمات الأذان، عبد الباسط افتراضيًا، الآيات لآخر الشاشة، ضغطة واحدة لمعنى الكلمة بكارت مستقل وشريط منبثق من تحت",
+  "sha256": "d40339afab3669049fee3e5d408e87a66e03a806437347b61b15bc5ce1e7e2f7",
+  "versionCode": 40,
+  "versionName": "12.27"
 }
