@@ -1,8 +1,8 @@
 {
-  "apkUrl": "",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=14_B_fNlPVuiPQvuhXjXqTWdw9RKjxUlE&export=download&confirm=t",
   "mandatory": false,
-  "notes": "جارٍ تجهيز أول إصدار مربوط بالتحديثات",
-  "sha256": "",
-  "versionCode": 30,
-  "versionName": "12.17"
+  "notes": "أول إصدار مربوط بالتحديثات وتعديلات المصمم عبر الإنترنت",
+  "sha256": "ac82dac7cd264e95884fdf1d0b7113433b7ea7a3e76426998bc65ba05a128b4c",
+  "versionCode": 31,
+  "versionName": "12.18"
 }
