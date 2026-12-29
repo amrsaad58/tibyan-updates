@@ -1,0 +1,45 @@
+{
+  "customReciters": [],
+  "defaults": {
+    "app_theme": 0,
+    "dark_mode": "auto",
+    "dz_font_scale": 1.0,
+    "motion_on": true,
+    "muezzin_idx": -1,
+    "page_bg": 0,
+    "reader_bg": 0,
+    "reciter": "ar.alafasy",
+    "reciter_idx": 0,
+    "show_dua_bar": true
+  },
+  "featureFlags": {
+    "editions": {
+      "indopak": false,
+      "kfgqpc_v1": false,
+      "kfgqpc_v2": false,
+      "madinah_qalun": false,
+      "madinah_warsh": false,
+      "shamarly": false,
+      "tajweed": false
+    },
+    "editionsFeature": false,
+    "tasmeeEnabled": false
+  },
+  "images": {
+    "iconUrls": {},
+    "splashUrl": ""
+  },
+  "publishedAt": "2026-12-29T12:06:55Z",
+  "revision": 1,
+  "schemaVersion": 1,
+  "settings": {
+    "dz_app_name": "تِبْيَان",
+    "dz_default_theme": 0,
+    "dz_designer": "عمرو سعد",
+    "dz_dua": "أرجو الدعاء لي ولوالدي، ودعواتكم لنا",
+    "dz_home_hidden": "",
+    "dz_home_keys": "quran,adhkar,prayer,qibla,tasbih,audio,library,tools,more",
+    "dz_home_order": "quran,adhkar,prayer,qibla,tasbih,audio,library,tools,more",
+    "dz_ticker_on": true
+  }
+}
