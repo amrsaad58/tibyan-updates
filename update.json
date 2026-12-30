@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1bCZmhYR0lTOk3LGdqrsjs3fytZlOUDMI&export=download&confirm=t",
+  "versionCode": 42,
+  "versionName": "12.29",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1rFXzkNugcbnNyxTT5msxcfMHhNrPNiAs&export=download&confirm=t",
+  "sha256": "f35c2ce3f300638b3202bbbd27403ea40efee8ce8a95ccd66e7c6980044ca374",
   "mandatory": false,
-  "notes": "صوت عبدالباسط عبدالصمد افتراضيًا للأذان للمستخدمين الجدد والحاليين، مع تحميله وحفظه للعمل دون إنترنت، والحفاظ على كلمات الأذان وتصميمها ومزامنتها كما هي",
-  "sha256": "6fe5ec6bf52cc52a7b01dc3fee585b78a560f896c6ae5306e05ca6e467e83263",
-  "versionCode": 41,
-  "versionName": "12.28"
+  "notes": "صوت عبدالباسط عبدالصمد افتراضيًا للأذان، وكلمات الأذان وتصميمها كما في النسخة 12.27 مع توقيتها على صوته، وصلاحيات أأمن حتى لا يحظر التثبيت، وإصلاح فحص التحديث"
 }
