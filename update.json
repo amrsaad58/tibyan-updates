@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1CGhssgCmPgIWb97ZCkyHBGvbKgNmDnr3&export=download&confirm=t",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1bCZmhYR0lTOk3LGdqrsjs3fytZlOUDMI&export=download&confirm=t",
   "mandatory": false,
-  "notes": "زر إغلاق كارت المعنى، أول البقرة لوحدها، فاصل على الآية المحددة، أفقي ملء الشاشة بلا قص، زوم كالفيديو، استماع من الصفحة الحالية، صوت السبحة، أيقونة إشعارات جديدة، مزامنة كلمات الأذان، عبد الباسط افتراضيًا، الآيات لآخر الشاشة، ضغطة واحدة لمعنى الكلمة بكارت مستقل وشريط منبثق من تحت",
-  "sha256": "d40339afab3669049fee3e5d408e87a66e03a806437347b61b15bc5ce1e7e2f7",
-  "versionCode": 40,
-  "versionName": "12.27"
+  "notes": "صوت عبدالباسط عبدالصمد افتراضيًا للأذان للمستخدمين الجدد والحاليين، مع تحميله وحفظه للعمل دون إنترنت، والحفاظ على كلمات الأذان وتصميمها ومزامنتها كما هي",
+  "sha256": "6fe5ec6bf52cc52a7b01dc3fee585b78a560f896c6ae5306e05ca6e467e83263",
+  "versionCode": 41,
+  "versionName": "12.28"
 }
