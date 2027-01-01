@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "12.29",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1rFXzkNugcbnNyxTT5msxcfMHhNrPNiAs&export=download&confirm=t",
-  "sha256": "f35c2ce3f300638b3202bbbd27403ea40efee8ce8a95ccd66e7c6980044ca374",
+  "versionCode": 47,
+  "versionName": "12.34",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1LtAoCZC1vXgbyFJyTaHX9LkEJQQ0t_wS&export=download&confirm=t",
+  "sha256": "699410b7adb83235f00541be1db2d1b62cc1e1648db6044767826e4481e53789",
   "mandatory": false,
-  "notes": "صوت عبدالباسط عبدالصمد افتراضيًا للأذان، وكلمات الأذان وتصميمها كما في النسخة 12.27 مع توقيتها على صوته، وصلاحيات أأمن حتى لا يحظر التثبيت، وإصلاح فحص التحديث"
+  "notes": "إصلاح قراءة الوضع الليلي، صفحة المصحف كاملة لآخر الشاشة بإطار هادئ وشريط علوي مرتب، تلوين تجويد اختياري، تسميع جديد للمستخدمين، وإصلاح تشغيل الصوت والبث المباشر"
 }
