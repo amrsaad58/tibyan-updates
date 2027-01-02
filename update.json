@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "12.34",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1LtAoCZC1vXgbyFJyTaHX9LkEJQQ0t_wS&export=download&confirm=t",
-  "sha256": "699410b7adb83235f00541be1db2d1b62cc1e1648db6044767826e4481e53789",
+  "versionCode": 57,
+  "versionName": "12.44",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1JXc_Q1FMLxKrcv-_Mle8wqkSPFBGtVWv&export=download&confirm=t",
+  "sha256": "712d4b9a750672ba0734a234ba4c3aceab2f6d8067b2698cee6164edf29d8b1e",
   "mandatory": false,
-  "notes": "إصلاح قراءة الوضع الليلي، صفحة المصحف كاملة لآخر الشاشة بإطار هادئ وشريط علوي مرتب، تلوين تجويد اختياري، تسميع جديد للمستخدمين، وإصلاح تشغيل الصوت والبث المباشر"
+  "notes": "مصحف جديد متناسق الصفحات بكلمات كبيرة موحدة، تقليب أفقي سلس ورأسي بكبسولات الصفحة والجزء والحزب، إصلاح المكتبة الصوتية والبث المباشر وزر إيقاف الصوت، وإصلاح الوضع الليلي"
 }
